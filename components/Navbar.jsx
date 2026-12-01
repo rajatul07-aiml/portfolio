@@ -145,7 +145,7 @@ const Navbar = () => {
 						<h1
 							className={`text-2xl font-bold tracking-wider ml-2 md:ml-0 transition-colors ease duration-500 cursor-pointer ${isNavOpen ? "text-white" : "text-black"
 								}`}>
-							ATUL
+							ATUL RAJ
 						</h1>
 					</Link>
 				</div>

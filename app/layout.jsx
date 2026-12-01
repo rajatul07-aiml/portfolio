@@ -23,12 +23,12 @@ const jost = Jost({
 });
 
 export const metadata = {
-	metadataBase: new URL("https://atulraj.vercel.app"),
-	title: "Atul Raj | Portfolio",
+	metadataBase: new URL("https://atulraj07.vercel.app"),
+	title: "Atul Raj | Developer Portfolio",
 	description:
-		"Atul Raj — Full-Stack Developer & AI/ML Engineer. Co-Founder at NexusForge, building 3D navigation web apps and intelligent automation systems.",
+		"Portfolio of Atul Raj — 1st-year B.Tech CSE (AI & ML) student at Asansol Engineering College & Co-Founder of NexusForge.",
 	author: "Atul Raj",
-	siteUrl: "https://atulraj.vercel.app",
+	siteUrl: "https://atulraj07.vercel.app",
 	applicationName: "Atul Raj Portfolio",
 	keywords: [
 		"Atul Raj",
@@ -41,11 +41,11 @@ export const metadata = {
 	],
 	openGraph: {
 		type: "website",
-		url: "https://atulraj.vercel.app",
-		title: "Atul Raj | Portfolio",
-		siteName: "Atul Raj | Portfolio",
+		url: "https://atulraj07.vercel.app",
+		title: "Atul Raj | Developer Portfolio",
+		siteName: "Atul Raj | Developer Portfolio",
 		description:
-			"Personal portfolio of Atul Raj — Full-Stack Developer & AI/ML Engineer.",
+			"Portfolio of Atul Raj — 1st-year B.Tech CSE (AI & ML) student at Asansol Engineering College & Co-Founder of NexusForge.",
 		images: [
 			{
 				url: "/og-image-rev.png",
@@ -55,13 +55,20 @@ export const metadata = {
 			},
 		],
 	},
+	twitter: {
+		card: "summary_large_image",
+		title: "Atul Raj | Developer Portfolio",
+		description:
+			"Portfolio of Atul Raj — 1st-year B.Tech CSE (AI & ML) student at Asansol Engineering College & Co-Founder of NexusForge.",
+		images: ["/og-image-rev.png"],
+	},
 };
 
 const jsonLd = {
 	"@context": "https://schema.org",
 	"@type": "Person",
 	name: "Atul Raj",
-	url: "https://atulraj.vercel.app",
+	url: "https://atulraj07.vercel.app",
 	jobTitle: "Full Stack & AI/ML Engineer",
 	worksFor: [
 		{ "@type": "Organization", name: "NexusForge", url: "https://nexusforgeagency.in" },
