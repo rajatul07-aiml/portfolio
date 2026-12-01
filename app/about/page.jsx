@@ -39,13 +39,13 @@ export default function Page() {
 							initial={{ scale: 1 }}
 							animate={{ scale: 1.6 }}
 							transition={{ ease: "circOut", duration: 1 }}
-							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[600px] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0 ">
+							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[600px] w-[80vw] md:w-[30vw] ">
 							<Image
 								src={Hero}
-								alt="Alvalen Shafel"
+								alt="Atul Raj"
 								fill
 								sizes="(max-width: 768px) 80vw, 30vw"
-								className="object-cover"
+								className="object-cover object-top"
 								placeholder="blur"
 							/>
 						</motion.div>

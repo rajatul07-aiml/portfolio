@@ -10,7 +10,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
-import Me4 from "@/public/image/me4.jpeg";
+import Me4 from "@/public/image/me4.jpg";
 import Me5 from "@/public/image/me5.jpg";
 import Me6 from "@/public/image/me6.jpg";
 
@@ -43,86 +43,52 @@ export default function Education() {
 	const [isExpanded, setIsExpanded] = useState(false);
 
 	const achievementsByYear = {
-		2025: [
-			{
-				icon: faMedal,
-				title: "1st place (Gold Medal)",
-				subtitle: "Fesmaro IT Business Competition",
-				date: "Mar 2025",
-				color: "from-yellow-400 to-orange-500",
-			},
-			{
-				icon: faAward,
-				title: "Finalist",
-				subtitle: "Hackfest Build to Billion 2025",
-				date: "Apr 2025",
-				color: "from-blue-500 to-purple-600",
-			},
-			{
-				icon: faMedal,
-				title: "3rd place (Bronze Medal)",
-				subtitle: "Faculty of Engineering Most Outstanding Student",
-				date: "Feb 2025",
-				color: "from-amber-600 to-yellow-600",
-			},
-		],
-		2024: [
+		2026: [
 			{
 				icon: faTrophy,
-				title: "Special Award | Gold Medal | Incubation Opportunity",
-				subtitle: "Indonesia Inventor Day 2024 (IID)",
-				date: "Aug 2024",
+				title: "Winner & Nominee (Internal College Round)",
+				subtitle: "Smart India Hackathon (SIH 2026)",
+				date: "2026",
 				color: "from-yellow-400 to-orange-500",
 			},
 			{
 				icon: faMedal,
-				title: "1st place (Gold Medal)",
-				subtitle: "Tech & Trade Expo 2024",
-				date: "Jul 2024",
+				title: "1st Place Winner",
+				subtitle:
+					"Google Developer Groups on Campus (GDGC) Hackathon & Technical Assessment",
+				date: "Aug 2026",
 				color: "from-yellow-400 to-orange-500",
-			},
-			{
-				icon: faMedal,
-				title: "2nd place (Silver Medal)",
-				subtitle: "IdeaFest 2024",
-				date: "Jul 2024",
-				color: "from-slate-400 to-slate-500",
 			},
 			{
 				icon: faAward,
-				title: "Finalist",
-				subtitle: "37th National Student Science Week (PIMNAS)",
-				date: "Oct 2024",
+				title: "4th Place",
+				subtitle: "Entrepreneurship Cell (E-Cell) Campus Competition",
+				date: "Aug 2026",
 				color: "from-blue-500 to-purple-600",
 			},
 			{
-				icon: faMedal,
-				title: "3rd place (Bronze Medal)",
-				subtitle: "Student Digital Innovation Competition (LIDM)",
-				date: "Jun 2024",
-				color: "from-amber-600 to-yellow-600",
+				icon: faGraduationCap,
+				title: "Google Cloud Skills Labs",
+				subtitle: "Compute Engine, Cloud Storage & HTTP(S) Load Balancing",
+				date: "2026",
+				color: "from-emerald-500 to-teal-600",
 			},
+		],
+		2025: [
 			{
-				icon: faMedal,
-				title: "3rd place (Bronze Medal)",
-				subtitle: "Fesmaro UI/UX Design",
-				date: "Jun 2024",
-				color: "from-amber-600 to-yellow-600",
+				icon: faGraduationCap,
+				title: "Class XII (JAC Board) — 75%",
+				subtitle: "Utkramit (+2) High School, Pesham, Birni (Science Stream)",
+				date: "2025",
+				color: "from-slate-500 to-slate-700",
 			},
 		],
 		2023: [
 			{
-				icon: faAward,
-				title: "Finalist",
-				subtitle: "36th National Student Science Week (PIMNAS)",
-				date: "Nov 2023",
-				color: "from-blue-500 to-purple-600",
-			},
-			{
 				icon: faMedal,
-				title: "3rd place (Bronze Medal)",
-				subtitle: "FORKAFEST 3.0 Web Development competition",
-				date: "Jan 2023",
+				title: "Class X (CBSE Board) — 91.4%",
+				subtitle: "DAV Public School, Kusunda Colliery, Dhanbad",
+				date: "2023",
 				color: "from-amber-600 to-yellow-600",
 			},
 		],
@@ -166,14 +132,14 @@ export default function Education() {
 						whileInView={{ opacity: 1, x: 0 }}
 						transition={{ duration: 0.8, delay: 0.2 }}>
 						<div className="font-medium text-lg mb-4">
-							2022 - 2025
+							2026 – 2030
 						</div>
 						<div>
 							<h2 className="font-semibold text-xl">
-								Universitas Negeri Malang
+								Asansol Engineering College (MAKAUT)
 							</h2>
 							<h3 className="text-md font-normal mb-3">
-								S1 Teknik Informatika | Computer Science
+								Bachelor of Technology (B.Tech) — CSE (AI &amp; ML)
 							</h3>
 							<div className="gap-4 mb-4 flex items-stretch md:h-[300px] xl:h-[400px]">
 								<div className="flex-[1] transition-all duration-300 ease-in-out hover:flex-[3] group">
@@ -181,8 +147,8 @@ export default function Education() {
 										src={Me5}
 										width={400}
 										height={225}
-										alt="University"
-										className="rounded-lg w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 ease-in-out"
+										alt="Atul Raj"
+										className="rounded-lg w-full h-full object-cover transition-all duration-300 ease-in-out"
 									/>
 								</div>
 								<div className="flex-[1] transition-all duration-300 ease-in-out hover:flex-[3] group">
@@ -190,8 +156,8 @@ export default function Education() {
 										src={Me4}
 										width={400}
 										height={225}
-										alt="University"
-										className="rounded-lg w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 ease-in-out"
+										alt="Atul Raj"
+										className="rounded-lg w-full h-full object-cover transition-all duration-300 ease-in-out"
 									/>
 								</div>
 								<div className="flex-[1] transition-all duration-300 ease-in-out hover:flex-[3] group">
@@ -199,64 +165,63 @@ export default function Education() {
 										src={Me6}
 										width={400}
 										height={225}
-										alt="University"
-										className="rounded-lg w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 ease-in-out"
+										alt="Atul Raj"
+										className="rounded-lg w-full h-full object-cover transition-all duration-300 ease-in-out"
 									/>
 								</div>
 							</div>
-							<div className="flex items-center gap-2">
-								<p className="text-gray-600 text-justify title text-lg">
-									I graduated as one of the{" "}
-									<span className="text-black font-medium">
-										Most Outstanding Students
-									</span>{" "}
-									from{" "}
-									<span className="text-black font-medium">
-										Universitas Negeri Malang
-									</span>
-									, completing my Bachelor in{" "}
-									<span className="text-black font-medium">
-										Computer Science
-									</span>{" "}
-									with a perfect GPA. My academic journey
-									was defined by a balance of rigorous
-									technical research and high-stakes
-									execution.
-									<br />
-									<br />
-									As the{" "}
-									<span className="text-black font-medium">
-										Co-Lead of Google Developer Group on
-										Campus (GDGoC)
-									</span>
-									, I spearheaded technical initiatives and
-									mentored a community of developers. Beyond
-									the classroom, I secured multiple national
-									and international honors, including being a{" "}
-									<span className="text-black font-medium">
-										two-time PIMNAS Finalist and an
-										Indonesia Inventor Day Gold Medalist
-									</span>
-									.
-									<br />
-									<br />
-									My education served as the engineering
-									foundation for my current work in{" "}
-									<span className="text-black font-medium">
-										Enterprise Architecture
-									</span>{" "}
-									and{" "}
-									<span className="text-black font-medium">
-										AI Implementation
-									</span>
-									. I remain committed to bridging academic
-									innovation with production-ready, scalable
-									software solutions.
-								</p>
-							</div>
-							<div className="flex flex-wrap gap-2 mt-4 text-sm">
-								<div className="bg-gray-300 text-black px-2 py-1 rounded-2xl">
-									GPA: 4 out of 4
+							<div className="space-y-4 mt-4">
+								<div className="bg-white/20 backdrop-blur-md border border-white/30 rounded-2xl p-4 shadow-sm">
+									<div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+										<h4 className="font-semibold text-base text-black">
+											Bachelor of Technology (B.Tech) — CSE (AI &amp; ML)
+										</h4>
+										<span className="text-xs font-medium bg-gray-200 text-gray-800 px-2.5 py-0.5 rounded-full">
+											2026 – 2030
+										</span>
+									</div>
+									<p className="text-sm font-medium text-gray-700 mb-1">
+										Asansol Engineering College (MAKAUT)
+									</p>
+									<p className="text-sm text-gray-600 leading-relaxed">
+										Focusing on Data Structures &amp; Algorithms, C/C++, Java,
+										and Machine Learning foundations.
+									</p>
+								</div>
+
+								<div className="bg-white/20 backdrop-blur-md border border-white/30 rounded-2xl p-4 shadow-sm">
+									<div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+										<h4 className="font-semibold text-base text-black">
+											Secondary (Class XII — Science)
+										</h4>
+										<span className="text-xs font-medium bg-gray-200 text-gray-800 px-2.5 py-0.5 rounded-full">
+											2025
+										</span>
+									</div>
+									<p className="text-sm font-medium text-gray-700 mb-1">
+										Utkramit (+2) High School, Pesham, Birni (JAC Board)
+									</p>
+									<p className="text-sm text-gray-600 leading-relaxed">
+										Completed Higher Secondary education with 75% in Science
+										stream.
+									</p>
+								</div>
+
+								<div className="bg-white/20 backdrop-blur-md border border-white/30 rounded-2xl p-4 shadow-sm">
+									<div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+										<h4 className="font-semibold text-base text-black">
+											Matriculation (Class X)
+										</h4>
+										<span className="text-xs font-medium bg-gray-200 text-gray-800 px-2.5 py-0.5 rounded-full">
+											2023
+										</span>
+									</div>
+									<p className="text-sm font-medium text-gray-700 mb-1">
+										DAV Public School, Kusunda Colliery, Dhanbad (CBSE Board)
+									</p>
+									<p className="text-sm text-gray-600 leading-relaxed">
+										Graduated with 91.4% aggregate.
+									</p>
 								</div>
 							</div>
 						</div>
@@ -293,8 +258,8 @@ export default function Education() {
 												}}>
 												{/* Year indicator for first achievement of each year */}
 												{index === 0 ||
-												visibleAchievements[index - 1]
-													?.year !==
+													visibleAchievements[index - 1]
+														?.year !==
 													achievement.year ? (
 													<div className="flex items-center gap-3 mb-3 mt-2">
 														<div className="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center">
@@ -308,8 +273,8 @@ export default function Education() {
 													</div>
 												) : null}
 
-												{/* Glassmorphism achievement card with monochrome to color effect */}
-												<div className="bg-white/20 backdrop-blur-md border border-white/30 rounded-2xl p-4 shadow-lg hover:bg-white/30 transition-all duration-300 hover:shadow-xl grayscale hover:grayscale-0">
+												{/* Glassmorphism achievement card */}
+												<div className="bg-white/20 backdrop-blur-md border border-white/30 rounded-2xl p-4 shadow-lg hover:bg-white/30 transition-all duration-300 hover:shadow-xl">
 													<div className="flex items-center gap-4">
 														<div
 															className={`aspect-square w-10 rounded-full bg-gradient-to-r ${achievement.color} flex items-center justify-center text-primary-foreground transition-all duration-300`}>

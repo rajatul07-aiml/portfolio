@@ -46,10 +46,12 @@ export default function Footer() {
 					</motion.h1>
 				</Link>
 			</div>
-			<footer className="flex justify-center items-center flex-col my-5 self-start]">
+			<footer className="flex justify-center items-center flex-col my-5">
 				<p className="text-gray-800 text-sm">
 					&copy;{new Date().getFullYear()} -{" "}
-					<span className="text-gray-700 text-lg">Alvalens</span>
+					<span className="text-gray-700 text-lg">
+						Atul Raj. All rights reserved.
+					</span>
 				</p>
 			</footer>
 		</div>

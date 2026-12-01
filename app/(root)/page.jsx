@@ -1,4 +1,4 @@
-// Copyright (C) 2025 Alvalen Bilyunazra
+// Copyright (C) 2025 Alvalen Bilyunazra (Modified by Atul Raj)
 // This file is part of Alvalens-porto-2-nextJs.
 // Licensed under the GNU GPL v3.0. See LICENSE for details.
 
@@ -11,7 +11,7 @@ import { FullPageWrapper, Section, useFullPage } from "@alvalens/react-fullpage-
 
 // components
 import Button from "@/components/Button";
-import Me from "@/public/image/alvalen-front.webp";
+import Me from "@/public/image/atul.jpg";
 import MeAbout from "@/public/image/me2.jpg";
 import Setup from "@/public/image/setup.jpg";
 import ProjectAll from "@/public/image/projects.png";
@@ -21,7 +21,6 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { faInstagram } from "@fortawesome/free-brands-svg-icons";
 import { faLinkedin } from "@fortawesome/free-brands-svg-icons";
-import { faDiscord } from "@fortawesome/free-brands-svg-icons";
 import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
 
 function ScrollIndicator() {
@@ -65,8 +64,9 @@ function ScrollIndicator() {
 const MyPage = () => {
 	return (
 		<FullPageWrapper>
+			{/* HERO SECTION */}
 			<Section>
-				<div className="mx-auto w-[82%] max-w-screen-2xl grid grid-cols-1 md:grid-cols-3 gap-4 p-10 overflow-hidden">
+				<div className="mx-auto w-[82%] max-w-screen-2xl grid grid-cols-1 md:grid-cols-3 gap-6 p-6 md:p-10 items-center">
 					<motion.div
 						className="col-span-2 flex flex-col justify-center items-center md:items-start text-center md:text-start"
 						initial={{ x: -100, opacity: 0 }}
@@ -74,54 +74,50 @@ const MyPage = () => {
 						transition={{
 							type: "spring",
 						}}>
-						<div className="block md:hidden col-span-1 mx-auto my-10">
-							<div className="bg-slate-500 rounded-full h-60 w-60 grayscale hover:grayscale-0 transition-all ease duration-300">
+						<div className="block md:hidden col-span-1 mx-auto my-6">
+							<div className="rounded-full h-44 w-44 overflow-hidden shadow-lg border-2 border-gray-200">
 								<Image
 									src={Me}
-									width={500}
-									height={500}
-									className="rounded-full w-full h-full object-cover "
-									alt="Alvalens"
+									width={400}
+									height={400}
+									className="rounded-full w-full h-full object-cover object-top"
+									alt="Atul Raj"
 									placeholder="blur"
 								/>
 							</div>
 						</div>
 						<motion.h3
-							className="uppercase text-xl mb-3 font-normal text tracking-[.5rem] text-gray-500"
+							className="uppercase text-sm md:text-base mb-2 font-medium tracking-[.4rem] text-gray-500"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
 								delay: 0.2,
 								type: "spring",
 							}}>
-							Alvalen Shafel
+							Atul Raj
 						</motion.h3>
 						<motion.h1
-							className="text-black text-4xl md:text-6xl lg:text-6xl 2xl:text-8xl font-bold my-2 md:my-5"
+							className="text-black text-3xl md:text-5xl lg:text-6xl font-extrabold my-2 leading-tight tracking-tight"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
 								delay: 0.3,
 								type: "spring",
 							}}>
-							Full Stack Software Engineer
+							CSE (AI &amp; ML) Student &amp; Web Developer
 						</motion.h1>
 						<motion.p
-							className="title text-md 2xl:text-xl mt-4 tracking-wider text-gray-500 leading-[1.7rem]"
+							className="title text-sm md:text-base lg:text-lg mt-3 tracking-wide text-gray-600 leading-relaxed max-w-2xl"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
 								delay: 0.4,
 								type: "spring",
 							}}>
-							Hi! I&rsquo;am Alvalen, a Fullstack Software
-							Engineer with a growing focus on Artificial
-							Intelligence. I architect scalable,
-							production-ready engines, from high-traffic Java
-							microservices to RAG-powered SaaS platforms.
+							1st-year B.Tech undergrad at Asansol Engineering College and Co-Founder of NexusForge. Focused on core programming (C, C++, Java), responsive web development, and 3D campus navigation tools.
 						</motion.p>
 						<motion.div
-							className="buttons flex flex-row justify-center items-center space-x-4 mt-10"
+							className="buttons flex flex-row justify-center items-center space-x-4 mt-6 md:mt-8"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
@@ -143,31 +139,33 @@ const MyPage = () => {
 						</motion.div>
 					</motion.div>
 					<motion.div
-						className="hidden md:flex col-span-1 mx-auto justify-center items-center "
+						className="hidden md:flex col-span-1 mx-auto justify-center items-center"
 						initial={{ x: 100, opacity: 0 }}
 						whileInView={{ x: 0, opacity: 1 }}
 						transition={{
 							delay: 0.7,
 							type: "spring",
 						}}>
-						<div className="rounded-full h-auto w-auto max-w-[26vw] lg:px-12 grayscale hover:grayscale-0 transition-all ease duration-300">
+						<div className="rounded-full w-[260px] h-[260px] overflow-hidden shadow-xl border-4 border-gray-100 flex-shrink-0">
 							<Image
 								src={Me}
 								width={400}
-								height={550}
+								height={400}
 								placeholder="blur"
-								alt="Alvalens"
-								className="rounded-full w-full h-full object-cover"
+								alt="Atul Raj"
+								className="rounded-full w-full h-full object-cover object-top"
 							/>
 						</div>
 					</motion.div>
 				</div>
 			</Section>
+			{/* ABOUT SECTION */}
 			<Section>
 				<div className="relative md:h-screen w-screen gap-4 flex justify-center items-center flex-col overflow-hidden">
-					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
+					{/* Photo Container - Clean, Rounded, Always Colourful, No Overflow */}
+					<div className="z-0 mb-40 md:mb-0 md:absolute md:top-1/2 md:right-[12%] md:-translate-y-1/2">
 						<motion.div
-							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[60vh] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0"
+							className="relative bg-slate-200 rounded-2xl h-[340px] md:h-[48vh] max-h-[440px] w-[75vw] md:w-[25vw] max-w-[360px] overflow-hidden shadow-2xl border border-gray-100"
 							initial={{
 								x: 300,
 								opacity: 0,
@@ -187,16 +185,19 @@ const MyPage = () => {
 							<Image
 								src={MeAbout}
 								fill
-								sizes="(max-width: 768px) 80vw, 30vw"
+								sizes="(max-width: 768px) 75vw, 25vw"
 								className="object-cover"
-								alt="Alvalens"
-								placeholder="blur"
+								style={{ objectPosition: "center 15%" }}
+								alt="Atul Raj"
+								priority
 							/>
 						</motion.div>
 					</div>
-					<div className="z-10 w-full absolute md:w-auto  md:left-[10%] top-[60%] md:top-1/3 col-span-2 flex flex-col justify-center items-start md:items-start text-start px-10 py-5">
+
+					{/* Text Container */}
+					<div className="z-10 w-full absolute md:w-auto md:left-[10%] top-[58%] md:top-1/3 col-span-2 flex flex-col justify-center items-start text-start px-10 py-5">
 						<motion.h1
-							className="bg-white lg:bg-transparent bg-opacity-50 px-3 md-px-0 text-black text-5xl md:text-8xl font-bold"
+							className="bg-white lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-black text-4xl md:text-7xl font-bold"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
@@ -207,15 +208,14 @@ const MyPage = () => {
 						</motion.h1>
 						<Hr />
 						<motion.p
-							className="title  text-xl mt-4 tracking-wider text-gray-500 leading-[1.7rem] mb-5"
+							className="title text-base md:text-lg mt-3 tracking-wide text-gray-600 leading-relaxed max-w-lg mb-5"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
 								delay: 0.2,
 								type: "spring",
 							}}>
-							A brief introduction my journey as a software
-							engineer.
+							A look into my academic journey, core programming projects, and agency work at NexusForge.
 						</motion.p>
 						<motion.div
 							initial={{ y: 40, opacity: 0 }}
@@ -231,11 +231,12 @@ const MyPage = () => {
 					</div>
 				</div>
 			</Section>
+			{/* PROJECTS SECTION */}
 			<Section>
 				<div className="relative md:h-screen w-screen gap-4 p-10 flex justify-center items-center flex-col overflow-hidden">
-					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
+					<div className="z-0 mb-48 md:mb-0 md:absolute md:top-1/2 md:right-[10%] md:-translate-y-1/2">
 						<motion.div
-							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[60vh] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0"
+							className="relative bg-slate-300 rounded-sm h-[380px] md:h-[55vh] w-[80vw] md:w-[30vw]"
 							initial={{
 								x: 300,
 								opacity: 0,
@@ -257,14 +258,14 @@ const MyPage = () => {
 								fill
 								sizes="(max-width: 768px) 80vw, 30vw"
 								className="object-cover"
-								alt="Alvalens Setup"
+								alt="Atul Raj Projects"
 								placeholder="blur"
 							/>
 						</motion.div>
 					</div>
-					<div className="z-10 w-full absolute md:w-auto  md:left-[10%] top-[60%] md:top-1/3 col-span-2 flex flex-col justify-center items-start md:items-start text-start px-10 py-5">
+					<div className="z-10 w-full absolute md:w-auto md:left-[10%] top-[60%] md:top-1/3 col-span-2 flex flex-col justify-center items-start text-start px-10 py-5">
 						<motion.h1
-							className="bg-white lg:bg-transparent bg-opacity-50 px-3 md-px-0 text-black text-5xl md:text-8xl font-bold"
+							className="bg-white lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-black text-4xl md:text-7xl font-bold"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
@@ -275,18 +276,14 @@ const MyPage = () => {
 						</motion.h1>
 						<Hr />
 						<motion.p
-							className="title  text-xl mt-4 tracking-wider text-gray-500 leading-[1.7rem] mb-5"
+							className="title text-base md:text-lg mt-3 tracking-wide text-gray-600 leading-relaxed max-w-lg mb-5"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
 								delay: 0.2,
 								type: "spring",
 							}}>
-							Selected works that I&apos;ve built over the years.
-							<span className="bg-transparent md:bg-gray-100 bg-opacity-50 xl:bg-transparent">
-								{" "}
-								and currently working on.
-							</span>
+							Selected web applications, 3D campus routing tools, and practical code projects I have designed and built.
 						</motion.p>
 						<motion.div
 							initial={{ y: 40, opacity: 0 }}
@@ -296,17 +293,19 @@ const MyPage = () => {
 								type: "spring",
 							}}>
 							<Button variation="primary">
-								<Link href="/projects">Learn More</Link>
+								<Link href="/projects">Explore Projects</Link>
 							</Button>
 						</motion.div>
 					</div>
 				</div>
 			</Section>
+
+			{/* CONTACT SECTION */}
 			<Section>
-				<div className="relative md:h-screen w-screen  gap-4 p-10 flex justify-center items-center flex-col overflow-hidden">
-					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
+				<div id="contact" className="relative md:h-screen w-screen gap-4 p-10 flex justify-center items-center flex-col overflow-hidden">
+					<div className="z-0 mb-48 md:mb-0 md:absolute md:top-1/2 md:right-[10%] md:-translate-y-1/2">
 						<motion.div
-							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[60vh] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0"
+							className="relative bg-slate-300 rounded-sm h-[380px] md:h-[55vh] w-[80vw] md:w-[30vw]"
 							initial={{
 								x: 300,
 								opacity: 0,
@@ -328,14 +327,14 @@ const MyPage = () => {
 								fill
 								sizes="(max-width: 768px) 80vw, 30vw"
 								className="object-cover"
-								alt="Alvalens Setup"
+								alt="Atul Raj Workspace"
 								placeholder="blur"
 							/>
 						</motion.div>
 					</div>
-					<div className="z-10 w-full absolute md:w-auto  md:left-[10%] top-[60%] md:top-1/3 col-span-2 flex flex-col justify-center items-start md:items-start text-start px-10 overflow-hidden">
+					<div className="z-10 w-full absolute md:w-auto md:left-[10%] top-[60%] md:top-1/3 col-span-2 flex flex-col justify-center items-start text-start px-10 overflow-hidden">
 						<motion.h1
-							className="bg-white lg:bg-transparent bg-opacity-50 px-3 md-px-0 text-black text-5xl md:text-8xl font-bold mb-3"
+							className="bg-white lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-black text-4xl md:text-7xl font-bold mb-3"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
@@ -346,36 +345,33 @@ const MyPage = () => {
 						</motion.h1>
 						<Hr />
 						<motion.p
-							className="title text-xl mt-4 tracking-wider text-gray-500 leading-[1.7rem] md:mb-5"
+							className="title text-base md:text-lg mt-3 tracking-wide text-gray-600 leading-relaxed md:mb-4"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
 								delay: 0.2,
 								type: "spring",
 							}}>
-							Feel free to contact me if you have any{" "}
-							<span className="bg-transparent md:bg-gray-100 bg-opacity-50 xl:bg-transparent">
-								questions or just want to say hi.
-							</span>
+							Feel free to reach out for project collaborations or technical discussions.
 						</motion.p>
 						<motion.p
-							className="title text-xl mt-4 tracking-wider text-gray-500 leading-[1.7rem] mb-5"
+							className="title text-base md:text-lg tracking-wide text-gray-800 font-medium mb-5"
 							initial={{ x: -100, opacity: 0 }}
 							whileInView={{ x: 0, opacity: 1 }}
 							transition={{
 								delay: 0.3,
 								type: "spring",
 							}}>
-							<a href="mailto:Alvalen.shafel04@gmail.com?subject=Hello&body=Hello Alvalens,">
-								alvalen.shafel04@gmail.com
+							<a href="mailto:mr.atulraj07@gmail.com?subject=Hello%20Atul&body=Hi%20Atul," className="hover:underline">
+								mr.atulraj07@gmail.com
 							</a>
 						</motion.p>
-						{/* icons */}
+						{/* Social Icons */}
 						<div className="flex justify-center items-center space-x-4">
 							<motion.a
-								href="mailto:Alvalen.shafel04@gmail.com?subject=Hello&body=Hello Alvalens,"
+								href="mailto:mr.atulraj07@gmail.com?subject=Hello%20Atul&body=Hi%20Atul,"
 								aria-label="Send email"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
+								className="flex justify-center items-center bg-gray-700 w-12 h-12 md:w-14 md:h-14 rounded-full text-gray-100 hover:bg-gray-500 transition-all ease-in-out duration-300"
 								initial={{ y: 40, opacity: 0 }}
 								whileInView={{ y: 0, opacity: 1 }}
 								transition={{
@@ -384,16 +380,16 @@ const MyPage = () => {
 								}}>
 								<FontAwesomeIcon
 									icon={faEnvelope}
-									className="text-3xl"
+									className="text-2xl md:text-3xl"
 								/>
 							</motion.a>
 
 							<motion.a
-								href="https://github.com/Alvalens"
+								href="https://github.com/rajatul07-aiml"
 								target="_blank"
 								rel="noopener noreferrer"
 								aria-label="GitHub profile"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
+								className="flex justify-center items-center bg-gray-700 w-12 h-12 md:w-14 md:h-14 rounded-full text-gray-100 hover:bg-gray-500 transition-all ease-in-out duration-300"
 								initial={{ opacity: 0, y: 40 }}
 								whileInView={{ opacity: 1, y: 0 }}
 								transition={{
@@ -402,15 +398,16 @@ const MyPage = () => {
 								}}>
 								<FontAwesomeIcon
 									icon={faGithub}
-									className="text-3xl"
+									className="text-2xl md:text-3xl"
 								/>
 							</motion.a>
+
 							<motion.a
-								href="https://www.instagram.com/alvalens_/"
+								href="https://www.linkedin.com/in/atul-raj-515103430"
 								target="_blank"
 								rel="noopener noreferrer"
-								aria-label="Instagram profile"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
+								aria-label="LinkedIn profile"
+								className="flex justify-center items-center bg-gray-700 w-12 h-12 md:w-14 md:h-14 rounded-full text-gray-100 hover:bg-gray-500 transition-all ease-in-out duration-300"
 								initial={{ opacity: 0, y: 40 }}
 								whileInView={{ opacity: 1, y: 0 }}
 								transition={{
@@ -418,16 +415,17 @@ const MyPage = () => {
 									opacity: { delay: 0.4 },
 								}}>
 								<FontAwesomeIcon
-									icon={faInstagram}
-									className="text-3xl"
+									icon={faLinkedin}
+									className="text-2xl md:text-3xl"
 								/>
 							</motion.a>
+
 							<motion.a
-								href="https://www.linkedin.com/in/alvalens/"
+								href="https://www.instagram.com/rajatul07/"
 								target="_blank"
 								rel="noopener noreferrer"
-								aria-label="LinkedIn profile"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
+								aria-label="Instagram profile"
+								className="flex justify-center items-center bg-gray-700 w-12 h-12 md:w-14 md:h-14 rounded-full text-gray-100 hover:bg-gray-500 transition-all ease-in-out duration-300"
 								initial={{ opacity: 0, y: 40 }}
 								whileInView={{ opacity: 1, y: 0 }}
 								transition={{
@@ -435,25 +433,8 @@ const MyPage = () => {
 									opacity: { delay: 0.5 },
 								}}>
 								<FontAwesomeIcon
-									icon={faLinkedin}
-									className="text-3xl"
-								/>
-							</motion.a>
-							<motion.a
-								href="https://discordapp.com/users/bloody#6118"
-								target="_blank"
-								rel="noopener noreferrer"
-								aria-label="Discord profile"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
-								initial={{ opacity: 0, y: 40 }}
-								whileInView={{ opacity: 1, y: 0 }}
-								transition={{
-									y: { delay: 0.5 },
-									opacity: { delay: 0.6 },
-								}}>
-								<FontAwesomeIcon
-									icon={faDiscord}
-									className="text-3xl"
+									icon={faInstagram}
+									className="text-2xl md:text-3xl"
 								/>
 							</motion.a>
 						</div>

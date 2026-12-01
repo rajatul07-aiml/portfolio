@@ -1,9 +1,9 @@
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Projects | Alvalens",
+  title: "Projects | Atul Raj",
   description:
-    "Selected projects spanning web development, AI/ML, and more. Built with Next.js, Spring Boot, Python, and modern frameworks.",
+    "Selected projects by Atul Raj spanning 3D campus navigation, full-stack web development, AI automation, and more.",
 };
 export default function Layout({ children }) {
   return (

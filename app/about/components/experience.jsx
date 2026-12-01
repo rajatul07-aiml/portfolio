@@ -6,180 +6,45 @@ import { useState } from "react";
 const experiences = [
 	{
 		id: 1,
-		startDate: "Sep 2023",
-		endDate: "Jan 2024",
-		company: "Universitas Negeri Malang",
-		position: "Assistant Lecturer",
-		type: "Seasonal",
-		location: "Malang, Indonesia",
-		description:
-			"Assisted in teaching and mentoring students in algorithms and data structures, focusing on practical applications and problem-solving techniques. Developed course materials and provided support in lab sessions.",
-		skills: ["Python", "C", "Algorithms", "Data Structures", "Mentoring"],
+		startDate: "2026",
+		endDate: "Present",
+		company: "NexusForge",
+		position: "Co-Founder & Web Lead",
+		type: "Leadership",
+		location: "Asansol, India",
+		bullets: [
+			"Architecting responsive client platforms and interactive web applications using Next.js and Tailwind CSS.",
+			"Engineering custom workflows, lead automation, and digital optimization tools.",
+		],
+		skills: ["Next.js", "React", "Tailwind CSS", "Webhooks", "Local SEO"],
 	},
 	{
 		id: 2,
-		startDate: "Jul 2024",
-		endDate: "Jan 2025",
-		company: "Outlier AI",
-		position: "AI Trainer",
-		type: "Freelance (Remote)",
-		location: "Oakland, California",
-		description:
-			"Trained LLM models using RLFH, focusing on enhancing their understanding of human language and improving their response accuracy. Collaborated with a team of AI specialists to refine model performance and ensure high-quality outputs.",
-		skills: [
-			"Generative AI",
-			"RLHF",
-			"LLM",
-			"Prompt Engineering",
-			"Teamwork",
+		startDate: "2026",
+		endDate: "2026",
+		company: "Smart India Hackathon (SIH 2026)",
+		position: "Winner & Nominee (Internal College Round)",
+		type: "Hackathon",
+		location: "Asansol Engineering College",
+		bullets: [
+			"Selected to represent college for technical innovation, product architecture, and rapid prototyping under competitive hackathon constraints.",
 		],
+		skills: ["System Architecture", "Rapid Prototyping", "Problem Solving"],
 	},
 	{
 		id: 3,
-		startDate: "Jun 2023",
-		endDate: "Feb 2025",
-		company: "PUI-PT DLI",
-		position: "Fullstack Developer",
-		type: "Freelance",
-		location: "Malang, Indonesia",
-		description:
-			"Crafted and maintained web applications using Laravel, ensuring high performance and responsiveness. Collaborated with designers and other  developers to create seamless user experiences.",
-		skills: ["Laravel", "MySQL", "PHP", "JavaScript", "Teamwork"],
-	},
-	{
-		id: 4,
-		startDate: "Apr 2025",
-		endDate: "Jul 2025",
-		company: "Vektorian Labophase",
-		position: "Front-end Developer",
-		type: "Freelance",
-		location: "Malang, Indonesia",
-		description:
-			"Developed and maintained web applications using Next.js. Focused on creating responsive and user-friendly interfaces while ensuring backend functionality. Collaborated with backend and designers to implement modern UI/UX principles.",
-		skills: ["Next.js", "Typescript", "Teamwork"],
-	},
-	{
-		id: 5,
-		startDate: "Sep 2023",
-		endDate: "Jul 2025",
-		company: "Self-Employed",
-		position: "Web Developer & AI Consultant",
-		type: "Freelance",
-		location: "Malang, Indonesia",
-		description:
-			"Architected a multi-modal AI mental health support system integrating Gemini API with a RAG pipeline and domain-specific fine-tuning. Implemented RBAC across multi-tenant apps and maintained 70-80% client retention across 15+ delivered projects spanning LMS, E-Commerce, and ERP systems.",
-		skills: [
-			"Next.js",
-			"React",
-			"Laravel",
-			"MySQL",
-			"PostgreSQL",
-			"MongoDB",
-			"Gemini API",
-			"RAG",
-			"RBAC",
+		startDate: "2026",
+		endDate: "2026",
+		company: "Google Developer Groups on Campus (GDGC) Hackathon",
+		position: "1st Place Winner",
+		type: "Hackathon",
+		location: "Asansol Engineering College",
+		bullets: [
+			"Built rapid software prototypes and collaborated on engineering problem-solving challenges.",
 		],
-	},
-	{
-		id: 6,
-		startDate: "Aug 2023",
-		endDate: "Feb 2025",
-		company: "PT Hafdzamedia Teknologi Aplikasi",
-		position: "Fullstack Web Developer",
-		type: "Part-time",
-		location: "Malang, Indonesia",
-		description:
-			"Developed and maintained web applications using React, Next.js, and Laravel. Focused on creating responsive and user-friendly interfaces while ensuring backend functionality.",
-		skills: [
-			"React",
-			"Next.js",
-			"Laravel",
-			"MySQL",
-			"JavaScript",
-			"TypeScript",
-			"Teamwork",
-		],
-	},
-	{
-		id: 7,
-		startDate: "Feb 2025",
-		endDate: "Aug 2025",
-		company: "Joki Proyek",
-		position: "IT Implementation Specialist",
-		type: "Contract (Remote)",
-		location: "Malang, Indonesia",
-		description:
-			"Engineered internal microservices architecture. Refactored legacy monolithic modules and optimized messaging systems using Laravel/Next.js.",
-		skills: [
-			"Next.js",
-			"Laravel",
-			"MySQL",
-			"PostgreSQL",
-			"JavaScript",
-			"TypeScript",
-			"MongoDB",
-			"Docker",
-			"Teamwork",
-		],
-	},
-	{
-		id: 8,
-		startDate: "Jun 2025",
-		endDate: "Present",
-		company: "Intervyou (Google for Startups & NVIDIA Inception)",
-		position: "Founder & Chief Technology Officer",
-		type: "Part-time",
-		location: "Remote",
-		description:
-			"Bootstrapped an AI-powered SaaS to 3,000+ registered users and profitability on GCP Cloud Run. Architected a multi-agent AI assessment engine for content, audio, and non-verbal evaluation, and designed a token-based monetization system for B2B pilots across SMK Telkom schools.",
-		skills: [
-			"Next.js",
-			"Node.js",
-			"Multi-Agent AI",
-			"GCP Cloud Run",
-			"PostgreSQL",
-		],
-	},
-	{
-		id: 9,
-		startDate: "Aug 2025",
-		endDate: "Aug 2026",
-		company: "MGG Software",
-		position: "Fullstack Programmer",
-		type: "Hybrid",
-		location: "Malang",
-		description:
-			"Contributed to a large-scale Singapore government enterprise platform on Spring Boot and React.js. Resolved a critical silent data-loss bug across 8 workflow services, cut endpoint latency ~50% on high-traffic modules, and delivered a third-party government integration with zero post-launch incidents.",
-		skills: [
-			"Java Spring Boot",
-			"React.js",
-			"MSSQL",
-			"Oracle",
-			"Azure AD",
-			"Hibernate",
-		],
-	},
-	{
-		id: 10,
-		startDate: "Aug 2026",
-		endDate: "Present",
-		company: "Vouch Technology",
-		position: "Fullstack Engineer",
-		type: "Full-time (Remote)",
-		location: "Singapore (Remote)",
-		description:
-			"Shipping full-stack production features within days, including bringing a new platform from development to go-live in roughly two weeks. Engineered production AI systems with tool calling and graceful error recovery, and built core product workflows spanning payments, background processing, and third-party integrations.",
-		skills: [
-			"Next.js",
-			"Node.js",
-			"Generative AI",
-			"Stripe",
-			"GCP Cloud Tasks",
-		],
+		skills: ["C", "C++", "JavaScript", "Algorithms", "Teamwork"],
 	},
 ];
-
-experiences.reverse();
 
 function Title() {
 	return (
@@ -200,7 +65,7 @@ function Title() {
 						delay: 0.7,
 						type: "spring",
 					}}>
-					Professional Experience
+					Milestones &amp; Leadership
 				</motion.h1>
 			</div>
 		</div>
@@ -269,9 +134,11 @@ function ExperienceCard({ experience, index, isEven }) {
 				</div>
 
 				{/* Description */}
-				<p className="text-gray-600 text-justify leading-relaxed mb-4">
-					{experience.description}
-				</p>
+				<ul className="list-disc pl-5 space-y-2 text-gray-600 leading-relaxed mb-4">
+					{experience.bullets.map((bullet, idx) => (
+						<li key={idx}>{bullet}</li>
+					))}
+				</ul>
 
 				{/* Skills */}
 				<div className="flex flex-wrap gap-2">

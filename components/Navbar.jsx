@@ -56,13 +56,13 @@ const NavItems = ({ isNavOpen, setIsNavOpen }) => {
 				variants={navVariant}
 				animate={isNavOpen ? "open" : "closed"}
 				initial={false}>
-				<div className="relative opacity-95 flex flex-col items-center space-x-8 min-h-[100vh] bg-gray-700 min-w-[100vw] ">
+				<div className="relative opacity-95 flex flex-col items-center space-x-8 min-h-[100vh] bg-gray-700 min-w-[100vw]">
 					<div className="flex flex-col items-center space-y-8 my-auto mx-0 z-50">
 						{/* title */}
 						<motion.h1
 							variants={itemVariants}
 							animate={isNavOpen ? "open" : "closed"}
-							className="text-6xl font-bold text-white ">
+							className="text-6xl font-bold text-white">
 							Menu
 						</motion.h1>
 						<Link href="/#home">
@@ -136,32 +136,30 @@ const Navbar = () => {
 		<>
 			<nav
 				ref={navRef}
-				className={`navbar px-5 md:px-24 w-screen fixed transition-colors ease duration-500 ${
-					isNavOpen
+				className={`navbar px-5 md:px-24 w-screen fixed transition-colors ease duration-500 ${isNavOpen
 						? "backdrop-filter backdrop-blur-md bg-gray-700 bg-opacity-50"
 						: "backdrop-filter backdrop-blur-md"
-				} inset-0  bg-opacity-50 flex flex-row justify-between items-center h-16 z-50 `}>
+					} inset-0 bg-opacity-50 flex flex-row justify-between items-center h-16 z-50`}>
 				<div>
-					<h1
-						className={`text-2xl ml-2 md:ml-0 transition-colors ease duration-500 ${
-							isNavOpen ? "text-white" : ""
-						}`}>
-						Alvalens
-					</h1>
+					<Link href="/">
+						<h1
+							className={`text-2xl font-bold tracking-wider ml-2 md:ml-0 transition-colors ease duration-500 cursor-pointer ${isNavOpen ? "text-white" : "text-black"
+								}`}>
+							ATUL
+						</h1>
+					</Link>
 				</div>
 				<div className="flex flex-row items-center">
 					<button
 						aria-label={isNavOpen ? "Close menu" : "Open menu"}
-						className="burger button flex flex-col justify-center items-center space-y-1.5 "
+						className="burger button flex flex-col justify-center items-center space-y-1.5"
 						onClick={toggleNav}>
 						<div
-							className={`w-10 h-1 bg-black rounded-full transition-all ease duration-300 ${
-								isNavOpen ? "rotate-45   bg-white translate-y-[2px]" : ""
-							}`}></div>
+							className={`w-10 h-1 bg-black rounded-full transition-all ease duration-300 ${isNavOpen ? "rotate-45 bg-white translate-y-[2px]" : ""
+								}`}></div>
 						<div
-							className={`w-10 h-1 bg-black rounded-full transition-all ease duration-300 ${
-								isNavOpen ? "-rotate-45 -translate-y-2 bg-white" : ""
-							}`}></div>
+							className={`w-10 h-1 bg-black rounded-full transition-all ease duration-300 ${isNavOpen ? "-rotate-45 -translate-y-2 bg-white" : ""
+								}`}></div>
 					</button>
 				</div>
 			</nav>
@@ -170,4 +168,5 @@ const Navbar = () => {
 		</>
 	);
 };
+
 export default Navbar;
